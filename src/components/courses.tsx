@@ -26,7 +26,7 @@ const courses: Course[] = [
   {
     title: "3-Month Visual Photography Course",
     originalPrice: "₹19,000",
-    discountedPrice: "₹15,000",
+    discountedPrice: "₹18,999",
     discountPercent: "21.05%",
     level: "Beginner to Pro",
     duration: "3 Months",
@@ -45,7 +45,7 @@ const courses: Course[] = [
   {
     title: "6-Month Pro Level Advanced Photography Course",
     originalPrice: "₹30,000",
-    discountedPrice: "₹25,000",
+    discountedPrice: "₹29,999",
     discountPercent: "16.67%",
     level: "Pro to Advanced",
     duration: "6 Months",
@@ -66,7 +66,7 @@ const courses: Course[] = [
   {
     title: "9-Month Photography Mastery Professional Course",
     originalPrice: "₹34,000",
-    discountedPrice: "₹29,000",
+    discountedPrice: "₹37,999",
     discountPercent: "14.71%",
     level: "Beginner to Advanced",
     duration: "9 months",
@@ -194,16 +194,12 @@ export default function Courses() {
                 </span>
 
                 <div className="flex flex-col items-center">
-                  <span className="text-sm text-gray-500 line-through">
+                  {/* <span className="text-sm text-gray-500 line-through">
                     {course.originalPrice}
-                  </span>
+                  </span> */}
 
                   <span className="text-2xl md:text-3xl font-bold text-[#ffde59]">
                     {course.discountedPrice}
-                  </span>
-
-                  <span className="text-xs text-green-400 font-semibold">
-                    {course.discountPercent} OFF
                   </span>
                 </div>
 
